@@ -1,7 +1,3 @@
-Spring 4.x web application overview
-==========================
-
-***
 * 작성자: 김지헌
 	- e-mail: <ihoneymon@gmail.com>
 	- Twitter: [@ihoneymon](https://twitter.com/ihoneymon)
@@ -382,7 +378,7 @@ public PathMatcher pathMatcher() {
 destination:/app/stomp/echo
 content-length:19
 
-{"name":"honeymon"} 
+{"name":"honeymon"}
 stomp.js:130 <<< MESSAGE
 destination:/subscribe/echo
 content-type:application/json;charset=UTF-8
@@ -390,7 +386,7 @@ subscription:sub-0
 message-id:b9_b174p-0
 content-length:39
 
-{"name":"honeymon","comment":"Hello, "} 
+{"name":"honeymon","comment":"Hello, "}
 ```
 * STOMP를 지원하기 위해서는 `@EnableWebSocketMessageBroker`과 `@Configuration`에서는 `AbstractWebSocketMessageBrokerConfigurer`를 상속받거나, `WebSocketMessageBrokerConfigurer` 인터페이스를 구현해야 한다.
 `@Configuration`에서 할 일은 2가지다.
