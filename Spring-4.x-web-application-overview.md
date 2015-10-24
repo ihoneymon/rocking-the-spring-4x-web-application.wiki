@@ -298,6 +298,7 @@ public ResponseEntity create() {
 * ViewController 설정
   - redirect, HttpStatusCodes, etc
   - [View Controllers](https://docs.spring.io/spring-framework/docs/current/spring-framework-reference/htmlsingle/#mvc-config-view-controller)
+
 	```java
 	/**
 		* ViewController 등록
@@ -378,7 +379,7 @@ public PathMatcher pathMatcher() {
 destination:/app/stomp/echo
 content-length:19
 
-{"name":"honeymon"}
+{"name":"honeymon"} 
 stomp.js:130 <<< MESSAGE
 destination:/subscribe/echo
 content-type:application/json;charset=UTF-8
@@ -386,7 +387,7 @@ subscription:sub-0
 message-id:b9_b174p-0
 content-length:39
 
-{"name":"honeymon","comment":"Hello, "}
+{"name":"honeymon","comment":"Hello, "} 
 ```
 * STOMP를 지원하기 위해서는 `@EnableWebSocketMessageBroker`과 `@Configuration`에서는 `AbstractWebSocketMessageBrokerConfigurer`를 상속받거나, `WebSocketMessageBrokerConfigurer` 인터페이스를 구현해야 한다.
 `@Configuration`에서 할 일은 2가지다.
